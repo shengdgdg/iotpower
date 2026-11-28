@@ -1,0 +1,7 @@
+macOS/.build/
+dist/*
+!dist/IOTPower-macOS.zip
+!dist/IOTPower-macOS.zip.sha256
+.DS_Store
+/IOTPower.exe
+/decompiled/
