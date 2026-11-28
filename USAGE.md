@@ -1,6 +1,6 @@
 # IOTPower macOS 使用指南
 
-IOTPower for macOS 用于读取 IoT Power 仪表的电压和电流，计算功率并保存记录。0.72.0 提供适用于 macOS 13 及以上的 Apple Silicon 和 Intel 通用包。CC 1.3.2 的 USB 直连采集已用 0.71.0 的采集代码实测。近期测试和各型号验收进度见 [功能对齐清单](MACOS_PARITY_CHECKLIST.md#实机验证记录)。
+IOTPower for macOS 用于读取 IoT Power 仪表的电压和电流，计算功率并保存记录。0.72.0 提供适用于 macOS 13 及以上的 Apple Silicon 和 Intel 通用包。该发布包已在 Apple Silicon 上使用 CC 1.3.2 验证 USB 直连采集及 CSV 导出。各型号的验收进度见 [功能对齐清单](MACOS_PARITY_CHECKLIST.md#实机验证记录)。
 
 ## 安装
 
